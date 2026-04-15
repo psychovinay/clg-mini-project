@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Traffic light</title>
+    <link rel="stylesheet" href="index.css">
+
+  </head>
+  <body>
+    <div class="signalbody">
+      <div id="red" class="lamp red"></div>
+      <div id="orange" class="lamp orange"></div>
+      <div id="green" class="lamp green"></div>
+    </div>
+    <div class="pole"></div>
+    <div class="signalbase"></div>
+
+    <div class="counter"></div>
+    <div class="timer">
+      <div class="num" id="timer-num">0</div>
+    </div>
+
+    <div class="holder1"></div>
+    <div class="holder2"></div>
+
+    <div class="display">
+      <div class="human">
+        <svg height="80" width="80">
+          <g id="human">
+            <circle id="human-head" r="10" cx="30" cy="30"></circle>
+            <polyline
+              id="human-body"
+              points="30 30, 30 60, 40 80, 30 60, 20 80, 30 60, 30 40, 45 55, 30 40, 15 55, 30 40"
+              style="stroke: #221f1f; stroke-linecap: round; stroke-width: 8"
+            ></polyline>
+          </g>
+        </svg>
+      </div>
+    </div>
+    <div class="holder3"></div>
+    <div class="holder4"></div>
+    <div class="road"></div>
+    <div class="car-container">
+      <img src="car.svg" alt="Car" class="car-image">
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
